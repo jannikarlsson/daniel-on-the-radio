@@ -44,7 +44,7 @@
     "eslint-plugin-react": "^7.37.5",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.1",
-    "netlify-cli": "^23.15.1",
+    "netlify-cli": "^27.23.0",
     "ts-jest": "^29.4.4",
     "typescript": "^5.9.3",
     "vite": "^7.1.7"
